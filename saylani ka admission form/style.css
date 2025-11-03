@@ -1,0 +1,105 @@
+/* Reset & basic setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 🌈 Background design */
+body {
+    /* Gradient background like Saylani theme */
+    background: linear-gradient(135deg, #e0f7fa, #a5d6a7);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px;
+}
+
+/* Main form container */
+.container {
+    width: 100%;
+    max-width: 600px;
+    background: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 100, 0, 0.2);
+}
+
+/* Header section */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header img {
+    width: 90px;
+    margin-bottom: 10px;
+}
+
+.header h2 {
+    color: #006400;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.header h3 {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Section titles */
+form h4 {
+    color: #006400;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #006400;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+/* Labels and inputs */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 500;
+    color: #333;
+}
+
+label span {
+    color: red;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #006400;
+    outline: none;
+}
+
+/* Submit button */
+button {
+    width: 100%;
+    background-color: #006400;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-top: 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background-color: #004d00;
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <img src="saylani ka logo.jpg" alt="Saylani Logo">
+            <h2>Saylani Welfare International Trust</h2>
+            <h3>Admission Form</h3>
+        </div>
+
+        <form>
+            <h4>Personal Information</h4>
+
+            <label>Full Name <span>*</span></label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Father's Name <span>*</span></label>
+            <input type="text" placeholder="Enter your father's name" required>
+
+            <label>Email <span>*</span></label>
+            <input type="email" placeholder="example@email.com" required>
+
+            <label>Phone Number <span>*</span></label>
+            <input type="tel" placeholder="03xx-xxxxxxx" required>
+
+            <label>Date of Birth</label>
+            <input type="date">
+
+            <label>CNIC / B-Form Number</label>
+            <input type="text" placeholder="42201-1234567-1">
+
+            <label>Gender</label>
+            <select>
+                <option selected disabled>Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            <label>Address</label>
+            <textarea rows="3" placeholder="Enter your address"></textarea>
+
+            <h4>Course Information</h4>
+
+            <label>Course Applied For <span>*</span></label>
+            <select required>
+                <option selected disabled>Select a course</option>
+                <option>Web and App Development</option>
+                <option>Graphic Designing</option>
+                <option>AI & Machine Learning</option>
+                <option>CCNA Networking</option>
+                <option>Others</option>
+            </select>
+
+            <label>Education</label>
+            <select>
+                <option selected disabled>Select education level</option>
+                <option>Matric</option>
+                <option>Intermediate</option>
+                <option>Bachelor</option>
+                <option>Master</option>
+            </select>
+
+            <label>Upload Photo (Passport Size)</label>
+            <input type="file" accept="image/*">
+
+            <button type="submit">Submit Form</button>
+        </form>
+    </div>
+
+</body>
+</html>
